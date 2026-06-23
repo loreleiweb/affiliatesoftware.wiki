@@ -1,1 +1,1 @@
-It's an affiliate marketing software like https://www.scaleo.io that lets you maximize revenue.
+An affiliate marketing software like https://www.scaleo.ai helps you unify all your marketing efforts into one place. 
